@@ -1,0 +1,11 @@
+FROM localhost/odoo-base:dev
+
+USER root
+
+COPY --chown=odoo:odoo oca-modules/ /mnt/extra-addons/
+
+USER odoo
+
+EXPOSE 8069
+
+CMD ["odoo"]
