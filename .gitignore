@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+credentials*
+secrets/
+*.gpg
+*.pem
+*.key
+*.kdbx
+
+# Persistent storage
+data/
+volumes/
+postgres-data/
+filestore/
+backups/
+*.sql
+*.dump
+
+# Local source repositories
+odoo/
+oca-modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Local configuration
+odoo.conf
+*.local.conf
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
