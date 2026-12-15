@@ -18,3 +18,13 @@ __pycache__/
 venv/
 .vscode/
 .idea/
+
+# Local configuration
+odoo.conf
+*.local.conf
+
+# Additional sensitive and persistent files
+*.kdbx
+postgres-data/
+filestore/
+tmp/
